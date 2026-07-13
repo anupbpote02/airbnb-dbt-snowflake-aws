@@ -1,0 +1,26 @@
+aws_dbt_snowflake_project:
+  outputs:
+    dev:
+      account: mfwppha-qt81017
+      database: AIRBNB
+      password: '@Nup_surekha_2499'
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: ANUPB024
+      warehouse: COMPUTE_WH
+  target: dev
+data_pipeline:
+  outputs:
+    dev:
+      account: qcc45137.us-east-1
+      database: dbt_db
+      password: '@Nup_surekha_2499'
+      role: dbt_role
+      schema: dbt_schema
+      threads: 10
+      type: snowflake
+      user: ANUPB024WORK
+      warehouse: dbt_wh
+  target: dev
