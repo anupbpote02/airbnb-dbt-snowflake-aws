@@ -1,4 +1,8 @@
+# Sensitive files
+profiles.yml
+.user.yml
 
+# DBT artifacts
 target/
 dbt_packages/
 logs/

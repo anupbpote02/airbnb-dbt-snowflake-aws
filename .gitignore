@@ -8,3 +8,15 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+# Sensitive files
+**/profiles.yml
+**/.env
+*.env
+
+# DBT artifacts
+**/target/
+**/dbt_packages/
+**/logs/
+.venv/
