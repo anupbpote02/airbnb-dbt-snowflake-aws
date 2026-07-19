@@ -19,4 +19,9 @@ wheels/
 **/target/
 **/dbt_packages/
 **/logs/
-.venv/
+.venv/.streamlit/secrets.toml
+
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
